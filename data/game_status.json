@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T01:06:56.542879+00:00",
+  "generated_at_utc": "2026-12-04T01:16:51.230625+00:00",
   "games": [
     {
       "game_pk": "849799",
@@ -12,7 +12,7 @@
       "home_lineup_confirmed": true,
       "lineups_confirmed": true,
       "doubleheader_game": "",
-      "status_checked_at_utc": "2026-12-04T01:06:56.542879+00:00",
+      "status_checked_at_utc": "2026-12-04T01:16:51.230625+00:00",
       "status_source": "MLB_STATS_API"
     }
   ]
